@@ -9,7 +9,6 @@
     "MixinEntityMobSpawningLightLevelOverride"
   ],
   "client": [
-    "MixinMinecraft_Example",
     "MixinNEIWorldOverlayRendererGetSpawnMode"
   ],
   "server": []

@@ -8,8 +8,6 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
 import com.percent.modernlighting.Utils;
 
-import static java.lang.Math.min;
-
 @Mixin(EntityMob.class)
 public class MixinEntityMobSpawningLightLevelOverride {
 
