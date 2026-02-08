@@ -1,6 +1,5 @@
 package com.percent.modernlighting;
 
-import net.minecraftforge.common.MinecraftForge;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
@@ -17,7 +16,9 @@ public class MyMod {
     public static final String MODID = "modernlighting";
     public static final Logger LOG = LogManager.getLogger(MODID);
 
-    @SidedProxy(clientSide = "com.percent.modernlighting.ClientProxy", serverSide = "com.percent.modernlighting.CommonProxy")
+    @SidedProxy(
+        clientSide = "com.percent.modernlighting.ClientProxy",
+        serverSide = "com.percent.modernlighting.CommonProxy")
     public static com.percent.modernlighting.CommonProxy proxy;
 
     @Mod.EventHandler
@@ -31,8 +32,6 @@ public class MyMod {
     // load "Do your mod setup. Build whatever data structures you care about. Register recipes." (Remove if not needed)
     public void init(FMLInitializationEvent event) {
         proxy.init(event);
-        System.out.println("Registering Events?");
-        MinecraftForge.EVENT_BUS.register(new EventHandlers());
     }
 
     @Mod.EventHandler
