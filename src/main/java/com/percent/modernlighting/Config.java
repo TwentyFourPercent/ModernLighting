@@ -1,4 +1,4 @@
-package com.myname.mymodid;
+package com.percent.modernlighting;
 
 import java.io.File;
 

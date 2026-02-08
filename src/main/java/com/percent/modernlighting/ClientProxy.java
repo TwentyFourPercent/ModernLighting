@@ -1,4 +1,4 @@
-package com.myname.mymodid;
+package com.percent.modernlighting;
 
 public class ClientProxy extends CommonProxy {
 
