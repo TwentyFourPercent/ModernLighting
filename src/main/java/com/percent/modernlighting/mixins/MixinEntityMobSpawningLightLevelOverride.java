@@ -17,7 +17,9 @@ public class MixinEntityMobSpawningLightLevelOverride {
         method = "isValidLightLevel",
         at = @At(value = "INVOKE", target = "Lnet/minecraft/world/World;getBlockLightValue(III)I"))
     private int fakeLightLevel(World world, int x, int y, int z) {
-        // int trueLightLevel = world.getBlockLightValue(x, y, z);
+        System.out.println("The World is " + world);
+        System.out.println("EnumSkyBlock.Sky " + EnumSkyBlock.Sky);
+        System.out.println("Getting Subtraction amount? " + world.skylightSubtracted);
         int sky = (world.getSavedLightValue(EnumSkyBlock.Sky, x, y, z) - world.skylightSubtracted);
         int block = world.getSavedLightValue(EnumSkyBlock.Block, x, y, z);
 
