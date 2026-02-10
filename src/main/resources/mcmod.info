@@ -3,7 +3,7 @@
 	"modList": [{
 		"modid": "${modId}",
 		"name": "${modName}",
-		"description": "Prevents monster spawning at block light level above 0. Bringing 1.17.10 more in-line with modern MC",
+		"description": "Prevents monster spawning at block light level above 0. Bringing 1.7.10 more in-line with modern MC",
 		"version": "${modVersion}",
 		"mcversion": "${minecraftVersion}",
 		"url": "https://github.com/TwentyFourPercent/ModernLighting",
